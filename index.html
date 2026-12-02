@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>لعبة تتبع التسلسل</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>لعبة تتبع التسلسل</h1>
+    <p id="statusText" class="status">اضغط "ابدأ اللعبة" للبدء</p>
+
+    <div class="stats">
+        <div>الجولة: <strong id="levelCount">0</strong></div>
+        <div>الأعلى: <strong id="bestScore">0</strong></div>
+    </div>
+
+    <div class="board" id="gameBoard">
+        <button type="button" class="pad pad-green" data-index="0" aria-label="المربع الأخضر"></button>
+        <button type="button" class="pad pad-red" data-index="1" aria-label="المربع الأحمر"></button>
+        <button type="button" class="pad pad-yellow" data-index="2" aria-label="المربع الأصفر"></button>
+        <button type="button" class="pad pad-blue" data-index="3" aria-label="المربع الأزرق"></button>
+    </div>
+
+    <div class="actions">
+        <button type="button" id="startBtn" onclick="startGame()">ابدأ اللعبة</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
